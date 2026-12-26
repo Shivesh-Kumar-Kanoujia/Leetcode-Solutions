@@ -48,6 +48,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/0013-roman-to-integer) |
 | [0073-set-matrix-zeroes](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0560-subarray-sum-equals-k](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 ## Two Pointers
@@ -108,6 +109,7 @@
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/0048-rotate-image) |
 ## Greedy
 |  |
@@ -116,6 +118,7 @@
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/0013-roman-to-integer) |
 | [1021-remove-outermost-parentheses](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Stack
