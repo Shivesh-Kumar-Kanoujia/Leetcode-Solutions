@@ -51,6 +51,7 @@
 | [0013-roman-to-integer](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/0013-roman-to-integer) |
 | [0073-set-matrix-zeroes](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0560-subarray-sum-equals-k](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/0560-subarray-sum-equals-k) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 ## Two Pointers
 |  |
 | ------- |
@@ -125,6 +126,7 @@
 | [0013-roman-to-integer](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/0013-roman-to-integer) |
 | [1021-remove-outermost-parentheses](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 ## Stack
 |  |
 | ------- |
@@ -139,4 +141,8 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/0005-longest-palindromic-substring) |
+## Counting
+|  |
+| ------- |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 <!---LeetCode Topics End-->
