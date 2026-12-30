@@ -114,6 +114,7 @@
 | ------- |
 | [0013-roman-to-integer](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/0048-rotate-image) |
+| [0050-powx-n](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/0050-powx-n) |
 ## Greedy
 |  |
 | ------- |
@@ -145,4 +146,8 @@
 |  |
 | ------- |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
