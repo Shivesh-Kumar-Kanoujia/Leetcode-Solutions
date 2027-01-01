@@ -13,6 +13,7 @@
 | [0048-rotate-image](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/0073-set-matrix-zeroes) |
+| [0075-sort-colors](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/0152-maximum-product-subarray) |
@@ -58,11 +59,13 @@
 | [0005-longest-palindromic-substring](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0015-3sum](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/0018-4sum) |
+| [0075-sort-colors](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/0075-sort-colors) |
 ## Sorting
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/0018-4sum) |
+| [0075-sort-colors](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/0075-sort-colors) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -150,4 +153,12 @@
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/0050-powx-n) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Shivesh-Kumar-Kanoujia/Leetcode-Solutions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
